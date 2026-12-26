@@ -1,0 +1,67 @@
+:root {
+    color-scheme: light dark;
+    --gutter: max(20px, calc((100vw - 720px) / 2));
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0 var(--gutter) 80px;
+    background: light-dark(#ffffff, #121212);
+    color: light-dark(#1c1c1c, #ececec);
+    font: 16px/1.75 "Helvetica Neue", Helvetica, Arial, "Hiragino Sans", sans-serif;
+    overflow-wrap: break-word;
+}
+
+header {
+    margin: 0 calc(var(--gutter) * -1) 40px;
+    padding: 20px var(--gutter) 36px;
+    background: var(--color);
+    color: var(--ink);
+}
+
+header a {
+    display: inline-block;
+    padding-block: 10px;
+    color: inherit;
+    font-weight: 700;
+    text-underline-offset: 4px;
+}
+
+h1 {
+    margin: 28px 0 0;
+    font-size: clamp(32px, 6vw, 48px);
+    line-height: 1.15;
+}
+
+/* 本文は <strong> と <br> で区切られているので、見出しとして整える */
+body > strong {
+    display: block;
+    margin: 44px 0 10px;
+    font-size: 21px;
+    line-height: 1.4;
+}
+
+br {
+    display: none;
+}
+
+p {
+    margin: 0 0 16px;
+}
+
+p:empty {
+    display: none;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+body > :not(header) a,
+body > a {
+    color: light-dark(#0b4085, #9cc4ff);
+}
