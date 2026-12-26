@@ -1,32 +1,42 @@
 [
     {
+        "id": "shiritori",
         "name": "英単語しりとり",
+        "color": "#f5f4e0",
+        "ink": "#111111",
         "genre": "ゲーム・教育",
         "icon": "shiritori.jpg",
         "description": "英単語を使ったしりとりで敵を倒すゲームアプリです。楽しみながら英単語を覚えられます。",
         "storeLinks": [
             {
                 "platform": "App Store",
-                "url": "https://apps.apple.com/jp/app/%E8%8B%B1%E5%8D%98%E8%AA%9E%E3%81%97%E3%82%8A%E3%81%A8%E3%82%8A/id1581560378?itsct=apps_box_badge&amp;itscg=30200"
+                "url": "https://apps.apple.com/jp/app/%E8%8B%B1%E5%8D%98%E8%AA%9E%E3%81%97%E3%82%8A%E3%81%A8%E3%82%8A/id1581560378?itsct=apps_box_badge&itscg=30200"
             }
         ],
         "privacyPolicy": "shiritori.html"
     },
     {
+        "id": "zukan-quiz",
+        "hidden": true,
         "name": "図鑑クイズ for ポケモン",
+        "color": "#ff3341",
+        "ink": "#160305",
         "genre": "ゲーム",
         "icon": "pokemonq.jpg",
         "description": "ポケモン図鑑の説明文からポケモン名を当てるクイズアプリです。正解数に応じたランキング機能や正解したポケモンを確認できる図鑑機能があります。",
         "storeLinks": [
             {
                 "platform": "App Store",
-                "url": "https://apps.apple.com/jp/app/%E5%9B%B3%E9%91%91%E3%82%AF%E3%82%A4%E3%82%BA-for-%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3/id1634552517?itsct=apps_box_badge&amp;itscg=30200"
+                "url": "https://apps.apple.com/jp/app/%E5%9B%B3%E9%91%91%E3%82%AF%E3%82%A4%E3%82%BA-for-%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3/id1634552517?itsct=apps_box_badge&itscg=30200"
             }
         ],
         "privacyPolicy": "pokemon-quiz.html"
     },
     {
+        "id": "wallpaper",
         "name": "シンプル壁紙メーカー",
+        "color": "#98ffd9",
+        "ink": "#0b1f18",
         "genre": "ユーティリティー",
         "icon": "color.png",
         "description": "シンプルなスマホ用壁紙を作れるアプリ。タイルやボーダー、ストライプなどの柄が簡単に作れるアプリです。",
@@ -43,7 +53,10 @@
         "privacyPolicy": "simple-wallpaper-maker.html"
     },
     {
+        "id": "lemon-music",
         "name": "Lemon Music",
+        "color": "#fcc80a",
+        "ink": "#1d1600",
         "genre": "音楽",
         "icon": "lemon_music.png",
         "description": "曲の再生時に曲名を読み上げてくれる音楽プレーヤーです。現在AppleMusicとの連携に対応しています。音楽を聴いていてこの曲の曲名なんだっけ？と思った際にはぜひお使いください。",
@@ -56,12 +69,19 @@
         "privacyPolicy": "song-speaker.html"
     },
     {
+        "id": "spin-canvas",
         "name": "SpinCanvas",
+        "color": "#1a1640",
+        "ink": "#ffffff",
         "genre": "お絵かき・エンタメ",
         "icon": "spin_canvas.png",
         "description": "ろくろのように回転する円盤をタップして色を乗せるお絵かきアプリです。指を置いたままにすると円盤が回ることで自然に円弧や輪が描けます。ブラシや下地、ガイド線を切り替えて、作品はPNGとして写真に保存・共有できます。",
-        "storeLinks": [],
-        "_todo": "App Store公開後にstoreLinksへURLを追加する",
+        "storeLinks": [
+            {
+                "platform": "App Store",
+                "url": "https://apps.apple.com/jp/app/spincanvas-%E3%82%8D%E3%81%8F%E3%82%8D%E3%81%A7%E6%A5%BD%E3%81%97%E3%82%80%E5%9B%9E%E8%BB%A2%E3%81%8A%E7%B5%B5%E3%81%8B%E3%81%8D%E3%82%A2%E3%83%97%E3%83%AA/id6813112125"
+            }
+        ],
         "privacyPolicy": "spin-canvas.html"
     }
 ]
